@@ -2,10 +2,10 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;pause=650&amp;duration=1500&amp;color=4493F8&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=32&amp;lines=Hi+there+%F0%9F%91%8B;I%27m+qixing-jk+%F0%9F%91%80" />
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;pause=650&amp;duration=1500&amp;color=4493F8&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=32&amp;lines=Hi+there+%F0%9F%91%8B;I%27m+Qixing-JK+%F0%9F%91%80" />
     <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;pause=650&amp;duration=1500&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=32&amp;lines=Hi+there+%F0%9F%91%8B;I%27m+qixing-jk+%F0%9F%91%80"
-      width="360" alt="Hi there, I'm qixing-jk" />
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=24&amp;pause=650&amp;duration=1500&amp;color=0969DA&amp;center=true&amp;vCenter=true&amp;width=360&amp;height=32&amp;lines=Hi+there+%F0%9F%91%8B;I%27m+Qixing-JK+%F0%9F%91%80"
+      width="360" alt="Hi there, I'm Qixing-JK" />
   </picture>
 </p>
 
