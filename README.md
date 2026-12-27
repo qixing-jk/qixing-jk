@@ -24,25 +24,21 @@
   <a href="https://trendshift.io/developers/11445" target="_blank"><img src="https://trendshift.io/api/badge/developers/11445" alt="qixing-jk | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 </p>
 
-<table width="100%" align="center">
-  <tr>
-    <td align="center">
-      <picture>
-        <source
-          media="(prefers-color-scheme: dark)"
-          srcset="https://github-stats-extended.vercel.app/api?username=qixing-jk&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;theme=dark_github&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR" />
-        <img
-          src="https://github-stats-extended.vercel.app/api?username=qixing-jk&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;theme=light_github&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR"
-          alt="GitHub Stats" />
-      </picture>
-      <picture>
-        <source
-          media="(prefers-color-scheme: dark)"
-          srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=qixing-jk&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;theme=dark_github" />
-        <img
-          src="https://github-stats-extended.vercel.app/api/top-langs/?username=qixing-jk&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;theme=light_github"
-          alt="Top Languages" />
-      </picture>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api?username=qixing-jk&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;theme=dark_github&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR" />
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=qixing-jk&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;theme=light_github&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR"
+      alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=qixing-jk&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;theme=dark_github" />
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=qixing-jk&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;bg_color=00000000&amp;theme=light_github"
+      alt="Top Languages" />
+  </picture>
+</p>
